@@ -1,0 +1,59 @@
+body {
+    background-color: #f4f7f6;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+h1 {
+    color: #2b580c; /* Un joli vert foncé (ou choisis ta couleur !) */
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+h2{
+    color: #2b580c;
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+form, section {
+    background: white;
+    padding: 30px;
+    border-radius: 12px; /* Des bords arrondis super modernes */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* Une ombre légère pour donner du relief */
+    width: 100%;
+    max-width: 500px; /* Pour que ça ne soit pas trop large */
+    margin-top: 20px;
+}
+
+li{
+    color: #2b580c
+}
+/* Conteneur de la barre de recherche */
+.search-container {
+    background: white;
+    padding: 10px 20px;
+    border-radius: 30px; /* Très arrondi pour un look moderne */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 500px;
+    margin: 20px 0;
+    border: 1px solid #eee;
+}
+
+/* L'icône loupe */
+.search-icon {
+    margin-right: 10px;
+    font-size: 1.2rem;
+}
+
+/* La zone de saisie elle-même */
+#barreRecherche {
+    border: none;
+    outline: none; /* Enlève la bordure bleue par défaut quand on clique */
+    width: 100%;
+    font-size: 1rem;
+    font-family: inherit;
+}

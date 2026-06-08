@@ -1,0 +1,57 @@
+/* 1. On change le fond de la page et la police */
+body {
+    background-color: #f4f7f6; /* Un gris très clair, plus doux que le blanc pur */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333; /* Un texte gris foncé, plus moderne que le noir */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Tout est centré horizontalement */
+    padding: 40px 20px;
+}
+
+/* 2. On stylise le titre principal */
+h1 {
+    color: #2b580c; /* Un joli vert foncé (ou choisis ta couleur !) */
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+
+/* 3. On crée une belle "carte" pour ton formulaire et ta description */
+form, section {
+    background: white;
+    padding: 30px;
+    border-radius: 12px; /* Des bords arrondis super modernes */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* Une ombre légère pour donner du relief */
+    width: 100%;
+    max-width: 500px; /* Pour que ça ne soit pas trop large */
+    margin-top: 20px;
+}
+
+/* 4. On rend les zones de texte et inputs super propres */
+textarea, input[type="email"], input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box; /* Évite que les cases dépassent */
+    font-family: inherit;
+}
+
+/* 5. Le bouton Soumettre qui réagit quand on passe la souris */
+input[type="submit"] {
+    width: 100%;
+    background-color: #2b580c;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease; /* Animation fluide */
+}
+
+input[type="submit"]:hover {
+    background-color: #438a14; /* Le bouton change de couleur au survol ! */
+}

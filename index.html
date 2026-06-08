@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma premiere page html</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="OIP.webp" />
+    <style>
+        .boutons {
+            background-color: green;
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+            display: inline;
+
+        }
+
+        #bouton-1 {
+            background-color: red;
+        }
+
+        #bouton-2 {
+            font-weight: bold;
+        }
+    </style>
+    <script>
+        alert('Bienvenue');
+    </script>
+</head>
+<body>
+    <header>
+        <h1>Comment coder </h1>
+        <div class="search-container">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="barreRecherche" placeholder="Rechercher une section (ex: Tableau, Boutons...)" />
+            <span class="search-icon"> ❌ </span>
+            <button id="btn-effacer">Effacer</button>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="a.html">La balise d'ancrage</a></li>
+                <li><a href="div.html">La balise div</a></li>
+                <li><a href="form.html">La balise de formulaire</a></li>
+                <li><a href="HEADING.HTML">Les balise du titre</a></li>
+                <li><a href="img.html">La balise d'image</a></li>
+                <li><a href="index.html">La balise</a></li>
+                <li><a href="input.html">La balise des entrée</a></li>
+                <li><a href="list.html">La balise ul, ol, li</a></li>
+                <li><a href="p.html">La balise pour les paragraphe</a></li>
+                <li><a href="span.html">La balise pour selectioner du texte</a></li>
+                <li>
+                    <a href="strong-em.html"
+                    >La balise pour mettre en gras en italique</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+        <h2>Artcile de blog</h2>
+        <article>
+            <h3>Mon super article</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem, dolores delectus! Consequuntur culpa, earum minima aut magnam quas? Delectus enim dolorum quidem distinctio tempore minima asperiores, possimus beatae nostrum tenetur!</p>
+            <p>
+                <strong
+                >L'introduction de mon article de blog résumée en un paragraphe</strong
+                >
+            </p>
+        </article>
+        </section>
+        <section>
+        <h2>Tableaux</h2>
+        <table border="1">
+           <thead>
+                <tr>
+                    <th>Prénom</th>
+                    <th>Age</th>
+                    <th>Moyenne</th>
+                </tr>
+           </thead>
+           <tbody>
+                <tr>
+                    <td>Alice</td>
+                    <td>24</td>
+                    <td>16/20</td>
+                </tr>
+                <tr>
+                    <td>Bob</td>
+                    <td>30</td>
+                    <td>13/20</td>
+                </tr>
+                <tr>
+                    <td>Rayane</td>
+                    <td>14</td>
+                    <td>20/20</td>
+                </tr>
+
+           </tbody>
+           <tfoot>
+                <tr>
+                    <td>3</td>
+                    <td>25.5</td>
+                    <td>16</td>
+                </tr>
+           </tfoot>
+        </table>
+    </main>
+        </section>
+        <section>
+            <h2>Input texte</h2>
+            <input type="text" />
+            <br />
+            <br />
+            <textarea rows="5" cols="50" placeholder="Mon super textarea"></textarea>
+        </section>
+        <section>
+            <h2>Autres</h2>
+            <code>print("Bonjour")</code>
+        </section>
+        <section>
+            <h2>Boutons</h2>
+            <div class="boutons" id="bouton-1">Boutons 1</div>
+            <div class="boutons" id="bouton-2">Boutons 2</div>
+        </section>
+    <footer>
+        <div>
+            <h5>Réeseaux sociaux</h5>
+            <ol>
+
+               <li><a href="https://www.youtube.com/@commentcoder">Youtube</a></li> 
+               <li><a href="https://www.github.com/commentcoder">Github</a></li> 
+               <li><a href="https://www.tiktok.com/@commentcoder">TikTok</a></li> 
+            </ol>
+
+        </div>
+<span>Comment coder 2024</span></footer>
+        <script src="main.js"></script>
+    </body>
+</html>
+
